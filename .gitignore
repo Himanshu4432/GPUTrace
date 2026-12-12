@@ -1,0 +1,9 @@
+build/
+gputrace
+gputrace.exe
+test_gputrace
+test_gputrace.exe
+*.o
+*.skel.h
+ebpf/vmlinux.h
+*.trace.json
